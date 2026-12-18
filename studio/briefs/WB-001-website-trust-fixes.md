@@ -21,5 +21,7 @@ Work on branch `claude/signal-site`. Make these changes, then run Studio `web-qa
 10. Analytics: add cookieless analytics (Vercel Web Analytics or Plausible) so enquiries can be measured.
 11. Performance: Lighthouse mobile on the preview; target LCP < 2.5 s, CLS < 0.1. Lazy-load the WebGL hero after first paint with the poster image.
 
+12. **Canonical domain (High, from claude-seo)**: set Vercel env `NEXT_PUBLIC_SITE_URL` = {PRODUCTION DOMAIN}. Today canonical, sitemap, robots and og:image all fall back to `https://jaspacreative.vercel.app`. Also shorten the homepage title to 60 characters or fewer, and make the first above-the-fold image eager (not lazy).
+
 ## Success criteria
 Real founders visible; test enquiry received in the inbox; test booking received; no "placeholder" or "coming soon" visible; Lighthouse mobile performance ≥ 80, SEO ≥ 95, accessibility ≥ 95.

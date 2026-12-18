@@ -1,0 +1,18 @@
+{
+  "_note": "Read by the who-to-contact skill. Values are Recommendations pending founder approval (see strategy/growth-strategy.md).",
+  "icp": {
+    "role_targets": ["Founder or owner of an independent UK product brand", "Marketing or ecommerce lead at a small UK consumer brand", "Owner of a small UK marketing or social agency (white-label)"],
+    "exclusion_criteria": ["Sole traders and partnerships for cold email (PECR consent needed)", "Large national brands with in-house studios", "Anyone on sales/suppression.csv", "Sectors we will not promote: gambling, tobacco/vapes, weapons"]
+  },
+  "psp": {
+    "primary_pain": "Good products that look ordinary online: weak product imagery, no video, inconsistent brand, a template store that does not convert.",
+    "signal_anchors": [
+      "Posted a freelance or part-time role for content, video, photography or design in the last 30 days",
+      "Launched a new product, range or brand in the last 60 days",
+      "Running or just closed a crowdfunding raise, or announced investment",
+      "Opened a public tender or request for quotation for branding, website or creative services",
+      "New stockist or retailer listing announced (e.g. a supermarket or department store)",
+      "Rebrand or new website announced or visibly in progress"
+    ]
+  }
+}

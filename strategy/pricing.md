@@ -20,6 +20,9 @@ Status: **Recommendation.** No Jaspa prices exist yet. Figures below are anchore
 - Up to 3 clients, about 40% off list (Product Content Pack Better at £750, Brand Launch Better at £2,100), until 31 January 2027.
 - In return: testimonial, case study rights, referral intro. 50% deposit, balance on delivery.
 
+## Founding offer guardrail (from fictional profitability test, 2026-12-18)
+At 40% off, a Brand Launch that overruns by a third earns about £170/day against a £350 target. Founding projects must fix scope: one product or one brand system, two revision rounds, a day cap stated in the SOW, extra work at list price. Track every project with `finance/tools/project_margin.py`.
+
 ## Terms
 50% deposit before work starts; 14-day payment; 2 revision rounds; quote valid 30 days; scope changes quoted separately. Templates: Studio `skills/business-ops` (quote, proposal, invoice, SOW).
 

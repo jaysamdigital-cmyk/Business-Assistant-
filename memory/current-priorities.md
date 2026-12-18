@@ -13,3 +13,6 @@
 | Studio brief ST-001 (showcase piece) | Founders paste brief | 2026-12-23 | Brief ready |
 | Warm network list (50 names) | Founders | 2026-12-24 | Open |
 | First 20 verified cold leads + audits | Assistant | 2026-12-31 | Waiting on niche decision |
+| Verify contacts for leads L-0001 to L-0005 in a browser (about 20 min) | Founders | 2026-12-22 | Open |
+| Decide on lead verification access (founder browser vs Firecrawl free tier) | Founders | 2026-12-22 | Open |
+| Set NEXT_PUBLIC_SITE_URL to the real domain (in WB-001) | Founders | 2026-12-23 | Open |

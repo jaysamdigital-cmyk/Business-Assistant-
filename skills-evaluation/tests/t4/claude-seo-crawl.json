@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "start_url": "http://localhost:3000/",
+    "canonical_host": "localhost",
+    "pages_crawled": 8,
+    "max_pages": 30,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 0,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 8
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "http://localhost:3000/about",
+      "http://localhost:3000/contact",
+      "http://localhost:3000/cookies",
+      "http://localhost:3000/privacy",
+      "http://localhost:3000/work/brand-case-study",
+      "http://localhost:3000/work/paid-social-case-study",
+      "http://localhost:3000/work/website-case-study"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "http://localhost:3000/",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/about",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/contact",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/cookies",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/privacy",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/work/brand-case-study",
+        "inlinks": 1
+      },
+      {
+        "url": "http://localhost:3000/work/paid-social-case-study",
+        "inlinks": 1
+      },
+      {
+        "url": "http://localhost:3000/work/website-case-study",
+        "inlinks": 1
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "http://localhost:3000/work/brand-case-study",
+        "inlinks": 1
+      },
+      {
+        "url": "http://localhost:3000/work/paid-social-case-study",
+        "inlinks": 1
+      },
+      {
+        "url": "http://localhost:3000/work/website-case-study",
+        "inlinks": 1
+      },
+      {
+        "url": "http://localhost:3000/",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/about",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/contact",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/cookies",
+        "inlinks": 7
+      },
+      {
+        "url": "http://localhost:3000/privacy",
+        "inlinks": 7
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "http://localhost:3000/",
+      "final_url": "http://localhost:3000/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "JASPA Creative | Digital marketing agency for small UK brands",
+      "title_len": 61,
+      "meta_description": "JASPA Creative is a UK digital marketing agency for small brands. Brand and identity, paid social and ads, content and video, websites and SEO.",
+      "desc_len": 143,
+      "h1": [
+        "JASPA Creative. Great brands don't start loud. They start right."
+      ],
+      "h1_count": 1,
+      "word_count": 669,
+      "canonical": "https://jaspacreative.vercel.app",
+      "inlinks": 7,
+      "outlinks": 7,
+      "images_total": 16,
+      "images_content_total": 16,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/about",
+      "final_url": "http://localhost:3000/about",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "About | JASPA Creative",
+      "title_len": 22,
+      "meta_description": "Meet the two founders behind JASPA Creative, a UK digital marketing agency for small brands ready to grow.",
+      "desc_len": 106,
+      "h1": [
+        "About JASPA"
+      ],
+      "h1_count": 1,
+      "word_count": 68,
+      "canonical": "https://jaspacreative.vercel.app/about",
+      "inlinks": 7,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/contact",
+      "final_url": "http://localhost:3000/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact | JASPA Creative",
+      "title_len": 24,
+      "meta_description": "Book a free 30-minute call with JASPA Creative, or send us a message about your brand, ads, content or website.",
+      "desc_len": 111,
+      "h1": [
+        "Contact"
+      ],
+      "h1_count": 1,
+      "word_count": 91,
+      "canonical": "https://jaspacreative.vercel.app/contact",
+      "inlinks": 7,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/cookies",
+      "final_url": "http://localhost:3000/cookies",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Cookie policy | JASPA Creative",
+      "title_len": 30,
+      "meta_description": "Which cookies the JASPA Creative website uses and how to control them.",
+      "desc_len": 70,
+      "h1": [
+        "Cookie policy"
+      ],
+      "h1_count": 1,
+      "word_count": 63,
+      "canonical": "https://jaspacreative.vercel.app/cookies",
+      "inlinks": 7,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/privacy",
+      "final_url": "http://localhost:3000/privacy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy policy | JASPA Creative",
+      "title_len": 31,
+      "meta_description": "How JASPA Creative collects, uses and protects your personal data.",
+      "desc_len": 66,
+      "h1": [
+        "Privacy policy"
+      ],
+      "h1_count": 1,
+      "word_count": 63,
+      "canonical": "https://jaspacreative.vercel.app/privacy",
+      "inlinks": 7,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/work/brand-case-study",
+      "final_url": "http://localhost:3000/work/brand-case-study",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Brand case study | JASPA Creative",
+      "title_len": 33,
+      "meta_description": "Brand case study: coming soon. Brand and identity by JASPA Creative.",
+      "desc_len": 68,
+      "h1": [
+        "Brand case study"
+      ],
+      "h1_count": 1,
+      "word_count": 75,
+      "canonical": "https://jaspacreative.vercel.app/work/brand-case-study",
+      "inlinks": 1,
+      "outlinks": 5,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/work/paid-social-case-study",
+      "final_url": "http://localhost:3000/work/paid-social-case-study",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Paid social case study | JASPA Creative",
+      "title_len": 39,
+      "meta_description": "Paid social case study: coming soon. Paid social and ads, Content and video by JASPA Creative.",
+      "desc_len": 94,
+      "h1": [
+        "Paid social case study"
+      ],
+      "h1_count": 1,
+      "word_count": 81,
+      "canonical": "https://jaspacreative.vercel.app/work/paid-social-case-study",
+      "inlinks": 1,
+      "outlinks": 5,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/work/website-case-study",
+      "final_url": "http://localhost:3000/work/website-case-study",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Website case study | JASPA Creative",
+      "title_len": 35,
+      "meta_description": "Website case study: coming soon. Web and SEO by JASPA Creative.",
+      "desc_len": 63,
+      "h1": [
+        "Website case study"
+      ],
+      "h1_count": 1,
+      "word_count": 75,
+      "canonical": "https://jaspacreative.vercel.app/work/website-case-study",
+      "inlinks": 1,
+      "outlinks": 5,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

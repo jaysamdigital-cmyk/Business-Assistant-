@@ -1,0 +1,9 @@
+severity,category,issue,url
+low,content,thin content: 154 words,https://jaspacreative.vercel.app/about
+low,content,thin content: 165 words,https://jaspacreative.vercel.app/contact
+low,content,thin content: 113 words,https://jaspacreative.vercel.app/cookies
+low,content,thin content: 113 words,https://jaspacreative.vercel.app/privacy
+low,description,description only 66 chars,https://jaspacreative.vercel.app/privacy
+low,description,description only 68 chars,https://jaspacreative.vercel.app/work/brand-case-study
+low,description,description only 63 chars,https://jaspacreative.vercel.app/work/website-case-study
+low,title,title 61 chars (truncates ~60),https://jaspacreative.vercel.app/

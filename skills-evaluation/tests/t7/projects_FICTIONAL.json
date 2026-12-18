@@ -1,0 +1,8 @@
+{"_note":"FICTIONAL TEST DATA - not Jaspa records","company":"Jaspa Creative (FICTIONAL TEST)","period":"Test month",
+"line_items":[
+{"name":"P1 Product Content Pack - days","type":"expense","department":"Content","category":"Labour days x350","budget":1225,"actual":1750},
+{"name":"P2 Brand Launch (founding) - days","type":"expense","department":"Brand","category":"Labour days x350","budget":3150,"actual":4200},
+{"name":"P3 Shopify Good - days","type":"expense","department":"Web","category":"Labour days x350","budget":2450,"actual":2275},
+{"name":"P4 Content retainer m1 - days","type":"expense","department":"Content","category":"Labour days x350","budget":1575,"actual":1925},
+{"name":"Fees invoiced","type":"revenue","department":"All","category":"Revenue","budget":7450,"actual":7450}
+]}

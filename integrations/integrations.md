@@ -19,6 +19,7 @@ Status key: **Live** (configured and verified in a session) · **Available** (to
 | CRM | Not needed yet | CSVs in `sales/` are enough under ~100 active leads | Revisit at month 3 (HubSpot free or Attio) |
 | Studio lead-gen `prospect.py` | Available (in Studio, tested on local sites only) | Lead audits and pitch drafts | First live run on verified leads |
 | Studio business-ops `bizdocs.py` | Available (tested) | Quotes, proposals, invoices | Fill `agency.yaml` with real company details |
+| Firecrawl (free tier) | Proposed | Fetch prospect pages for lead verification from cloud sessions | Founders approve; key saved as a network secret |
 | Companies House API (free key) | Proposed | Verify limited-company status for PECR | Founders create free key; stored as a network secret, never in git |
 
 Never mark a row Live until a session has used it successfully with Jaspa data.

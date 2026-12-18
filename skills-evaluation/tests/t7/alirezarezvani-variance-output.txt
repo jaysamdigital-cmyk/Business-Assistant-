@@ -1,0 +1,39 @@
+======================================================================
+BUDGET VARIANCE ANALYSIS
+======================================================================
+
+  Company: Jaspa Creative (FICTIONAL TEST)
+  Period:  Test month
+
+--- EXECUTIVE SUMMARY ---
+  Revenue:  Actual +$7.5K vs Budget +$7.5K ($0.00, +0.0%)
+  Expenses: Actual +$10.2K vs Budget +$8.4K (+$1.8K, +20.8%)
+  Net Impact: $-1.8K
+  Total Items: 5  |  Material: 3  |  Favorable: 1  |  Unfavorable: 4
+
+--- MATERIAL VARIANCES ---
+  (Threshold: 10.0% or $200)
+
+  P1 Product Content Pack - days (Content)
+    Actual: +$1.8K | Budget: +$1.2K
+    Variance: +$525.00 (+42.9%) - Unfavorable
+
+  P2 Brand Launch (founding) - days (Brand)
+    Actual: +$4.2K | Budget: +$3.1K
+    Variance: +$1.1K (+33.3%) - Unfavorable
+
+  P4 Content retainer m1 - days (Content)
+    Actual: +$1.9K | Budget: +$1.6K
+    Variance: +$350.00 (+22.2%) - Unfavorable
+
+--- DEPARTMENT SUMMARY ---
+  Content: Variance +$875.00 (+31.2%) | Fav: 0 / Unfav: 2
+  Brand: Variance +$1.1K (+33.3%) | Fav: 0 / Unfav: 1
+  Web: Variance $-175.00 (-7.1%) | Fav: 1 / Unfav: 0
+  All: Variance $0.00 (+0.0%) | Fav: 0 / Unfav: 1
+
+--- CATEGORY SUMMARY ---
+  Labour days x350: Variance +$1.8K (+20.8%)
+  Revenue: Variance $0.00 (+0.0%)
+
+======================================================================

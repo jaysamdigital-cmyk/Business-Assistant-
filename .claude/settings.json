@@ -1,0 +1,22 @@
+{
+  "enabledPlugins": {
+    "small-business@knowledge-work-plugins": true,
+    "claude-seo@agricidaniel-claude-seo": true
+  },
+  "extraKnownMarketplaces": {
+    "knowledge-work-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/knowledge-work-plugins",
+        "ref": "92decd0c4cfae68da96a7a8d3713f252750f1ee8"
+      }
+    },
+    "agricidaniel-claude-seo": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-seo",
+        "ref": "v3.0.0"
+      }
+    }
+  }
+}

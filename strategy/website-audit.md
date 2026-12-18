@@ -23,6 +23,12 @@ Source: `Website-Build` branch `claude/signal-site` (code), not the rendered pag
 | 9 | Heavy WebGL/motion | Can hurt mobile speed and SEO on low-end phones | Run web-qa + Lighthouse on preview; keep LCP under 2.5 s | Website-Build |
 | 10 | Single page + 2 subpages | Almost no indexable content for search | Service pages, location page, niche landing page (later) | Website-Build |
 
+## Verified by claude-seo crawl of a local production build (2026-12-18)
+- **High**: canonical tags, sitemap, robots.txt and og:image all use `https://jaspacreative.vercel.app` (the code fallback because `NEXT_PUBLIC_SITE_URL` is unset). That domain is not confirmed as Jaspa's. Fix: set `NEXT_PUBLIC_SITE_URL` in Vercel to the real production domain before launch.
+- Medium: homepage title is 61 characters (may truncate); first content image is lazy-loaded (LCP risk).
+- Low: 7 thin pages (about, contact, policies, placeholder cases). Placeholder cases are correctly `noindex`.
+- Evidence: `skills-evaluation/tests/t4/`.
+
 ## SEO starting point (recommendations, not yet researched with keyword volume data)
 Commercial-intent themes to validate with a keyword tool once one is connected:
 - "[niche] branding agency UK", "Shopify agency for small brands", "small business branding package UK", "product video for Shopify", "3D product animation UK", "TikTok ads agency small business".

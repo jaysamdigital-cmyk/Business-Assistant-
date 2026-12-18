@@ -1,6 +1,6 @@
 # Outreach templates
 
-Rules: one-to-one, personalised first line written from something real on their site/socials, sent by a founder from their own mailbox. Every cold email ends with the signature block (identity, postal address, opt-out). Never claim clients or results Jaspa does not have.
+Rules (updated 2026-12-18 after skills test T2): no attachments or tracking pixels in a first touch; plain text; under 100 words where possible; no compliment openers. One-to-one, personalised first line written from something real on their site/socials, sent by a founder from their own mailbox. Every cold email ends with the signature block (identity, postal address, opt-out). Never claim clients or results Jaspa does not have.
 
 ## 1. Warm network (personal message, WhatsApp/DM/email)
 > Hi {first name}, hope you're well. {Founder 2} and I have started a small creative studio, Jaspa, making product brands look premium online: product videos, 3D, branding and Shopify stores. We're taking on three founding clients at a reduced rate in exchange for a case study. Do you know anyone with a product business who'd benefit? Even one name helps. Thanks either way.
@@ -16,7 +16,7 @@ Subject: {Brand}'s product pages: 3 quick ideas
 > 2. {Finding 2}
 > 3. {Finding 3}
 >
-> I've put them in a one-page audit, attached. Free to use whether or not we talk.
+> I've written them up as a one-page audit. Want me to send it? Free to use whether or not we talk.
 >
 > We're Jaspa Creative, a two-person UK studio making product content, 3D and Shopify stores for independent brands. We're taking three founding clients this winter at a reduced rate. If a 20-minute call would be useful, here's my calendar: {booking link}.
 >
