@@ -11,7 +11,7 @@ Answer inline and the assistant will move the answer into the right record. Orde
 7. **Prices**: any prices already quoted or agreed? Any minimum project size you won't go below?
 8. **Niche preference**: any industries you love or refuse to work with?
 9. **Network**: roughly how many business owners do you know personally (friends, family, past colleagues, local businesses)?
-10. **Jason / Phillips Digital**: what is the relationship? Partner, collaborator, subcontractor? Could he refer work or white-label?
+10. **Jason / Phillips Digital**: the jaspa-leads skill says "Jason handles contact", so Jason appears to be part of Jaspa. Is Jason a Jaspa founder, and is Phillips Digital his separate business (the skill says not to mix in the founders' other businesses)? This decides how his motion/3D work can be shown as Jaspa proof.
 11. **Socials**: do Jaspa Instagram / TikTok / LinkedIn accounts exist? Handles?
 12. **Tools**: which accounts exist already: Google Workspace, Search Console, GA4, Meta Business, Stripe, Cal.com/Calendly, CRM?
 13. **Website**: which branch is the chosen design (signal, orbit, island)? When do you want it in production?

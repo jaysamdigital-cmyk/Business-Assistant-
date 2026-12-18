@@ -23,6 +23,8 @@ Last updated: 2026-12-18. Evidence: `skills-evaluation/`. Only change this list 
 | customer-research | 2.0.9 | same | Interviews, review mining, ICP evidence | |
 | who-to-contact | (no version), 202787cd | cmj-hub/claude-prospect-list | Gate: a lead needs one checkable signal before it gets a slot | Format check only; ignore its prompts to install companion packs |
 
+| jaspa-leads | founder-authored, 2026-12-18 | Uploaded by the founders | **Primary lead workflow**: Reddit-first fresh demand, agency overflow, tenders, evidence-based prospects, verification labels, copy-ready replies in chat | Reddit and most job boards are outside the cloud allowlist or block automated access, so live checks may fail: the skill then reports the access limitation, as designed. Writes no records |
+
 Context files these skills read: `.agents/product-marketing.md`, `brand-config.json`.
 
 ## Already available, not installed here
@@ -34,7 +36,7 @@ lead-gen (`prospect.py` audits, gig packs), business-ops (`bizdocs.py`: quotes, 
 ## Responsibility map (one primary skill per job)
 | Job | Primary | Support |
 |---|---|---|
-| Find leads | prospecting | who-to-contact (gate), Studio lead-gen (site audits) |
+| Find leads | **jaspa-leads** | prospecting (method), who-to-contact (gate), Studio lead-gen (site audits) |
 | Write outreach | small-business outreach-composer | cold-email (deliverability, compliance) |
 | Proposals and quotes | small-business proposal-builder | Studio business-ops (PDF documents) |
 | Campaigns and content | launch + social | lead-magnets, offers, copywriting |
