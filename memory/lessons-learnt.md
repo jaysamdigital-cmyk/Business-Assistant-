@@ -7,3 +7,4 @@
 - 2026-12-18 · The Studio seo-audit masked a wrong canonical domain because of its --site-url rewrite; claude-seo caught it. Use claude-seo for anything that matters.
 - 2026-12-18 · Crowdfunding roundups (TechRound weekly) are a clean source of dated, public demand signals for product brands.
 - 2026-12-18 · Cold email: no attachments on first touch; offer the audit instead.
+- 2026-12-18 · Four site designs on four branches split the effort. Signal (newest, most polish) scores 54 on mobile speed; Orbit scores 99. Pick one before more design work.

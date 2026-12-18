@@ -9,7 +9,10 @@
 |---|---|---|---|
 | Answer open questions 1 to 6 | Founders | 2026-12-22 | Open |
 | Approve niche + founding offer + prices | Founders | 2026-12-22 | Open |
-| Website brief WB-001 (trust fixes) to Website-Build | Founders paste brief | 2026-12-23 | Brief ready |
+| Pick one site design (speed check favours Orbit, see strategy/site-speed-check-2026-12-18.md) | Founders | 2026-12-20 | Open |
+| Website brief WB-001 (trust fixes) to Website-Build | Founders paste brief | 2026-12-23 | Brief ready; Orbit fixes on branch claude/orbit-fixes |
+| Privacy and cookie policy text | Founders fill company details | 2026-12-30 | Drafted in website/ |
+| Profiles, bios, launch posts | Founders approve | 2026-12-29 | Drafted in marketing/profiles-and-launch-posts.md |
 | Studio brief ST-001 (showcase piece) | Founders paste brief | 2026-12-23 | Brief ready |
 | Warm network list (50 names) | Founders | 2026-12-24 | Open |
 | First 20 verified cold leads + audits | Assistant | 2026-12-31 | Waiting on niche decision |
