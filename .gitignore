@@ -1,0 +1,12 @@
+# Confidential: never commit
+finance/private/
+clients-private/
+*.env
+.env*
+*.key
+*.pem
+credentials*.json
+# OS / tooling
+.DS_Store
+node_modules/
+__pycache__/

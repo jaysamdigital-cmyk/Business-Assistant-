@@ -1,0 +1,15 @@
+# Current priorities (updated 2026-12-18)
+
+1. **Make the business sellable**: answer `open-questions.md` 1 to 6, then fix the website trust gaps (founders, contact, booking, socials, policies). Without these, outreach converts poorly.
+2. **Create proof fast**: 2 founding-client projects at a reduced price in exchange for a case study and testimonial, plus 1 self-initiated showcase piece. See `strategy/fastest-route-to-clients.md`.
+3. **Start a steady pipeline**: warm network list this week; first 20 verified cold leads with mini-audits next week.
+
+## Outstanding tasks
+| Task | Owner | Due | Status |
+|---|---|---|---|
+| Answer open questions 1 to 6 | Founders | 2026-12-22 | Open |
+| Approve niche + founding offer + prices | Founders | 2026-12-22 | Open |
+| Website brief WB-001 (trust fixes) to Website-Build | Founders paste brief | 2026-12-23 | Brief ready |
+| Studio brief ST-001 (showcase piece) | Founders paste brief | 2026-12-23 | Brief ready |
+| Warm network list (50 names) | Founders | 2026-12-24 | Open |
+| First 20 verified cold leads + audits | Assistant | 2026-12-31 | Waiting on niche decision |

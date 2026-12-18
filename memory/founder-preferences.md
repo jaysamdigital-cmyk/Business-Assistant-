@@ -1,0 +1,7 @@
+# Founder preferences
+
+Recorded preferences only. Add with a date and source.
+
+- 2026-12-18 (master prompt): British English, GBP reporting, concise actionable reports, challenge poor decisions, approval needed for external comms, spending, contracts and live system changes.
+- 2026-12-18 (website rules in Website-Build README): UK English, short sentences, no em dashes, no invented results, clients or testimonials; example data labelled on screen.
+- 2026-12-18 (Studio CLAUDE.md): no finished media in git; credentials never in git; drafts and paused campaigns over live changes.
